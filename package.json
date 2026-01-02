@@ -1,0 +1,9 @@
+{
+  "name": "picnic-skill",
+  "version": "1.0.0",
+  "description": "Picnic grocery shopping skill for Syntra",
+  "type": "module",
+  "dependencies": {
+    "picnic-api": "^3.2.0"
+  }
+}
